@@ -1,0 +1,59 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+
+<button id="btn1" onclick="dispalyDate()">Date and Time</button>
+<h1 id="head1"></h1>
+
+    <script>
+        function dispalyDate(){
+            const date_time=new Date();
+            console.log(date_time);
+            h1=document.getElementById("head1")
+            h1.document=date_time;
+            h1.innerText=date_time;
+            h1.style.color="yellow"
+            
+        }
+
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Get Form Values</title>
+</head>
+<body>
+<form id="nameForm">
+  <label>First Name:</label>
+  <input type="text" id="firstName" name="firstName"><br><br>
+
+  <label>Last Name:</label>
+  <input type="text" id="lastName" name="lastName"><br><br>
+
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+  document.getElementById("nameForm").addEventListener("submit", function(event) {
+    event.preventDefault(); 
+
+    let first = document.getElementById("firstName").value;
+    let last = document.getElementById("lastName").value;
+
+    console.log("First Name:", first);
+    console.log("Last Name:", last);
+  });
+</script>
+</body>
+</html>

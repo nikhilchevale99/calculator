@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+      body{
+        background-color: bisque;
+      }
+      #form1{
+        text-align: center;
+        
+      }
+      .container{
+        width: 300px;
+        margin: 100px auto;
+        padding: 20px;
+        background-color:darkslategrey;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgb(228, 195, 195);
+      }
+      #btn[type="submit"]:hover{
+        background-color: red;
+      }
+      
+
+
+    </style>
+ </head>
+<body>
+    <div class="container">
+  <form action="" id="form1">
+
+     <h2>Form</h2>
+    <label for="name">Name:</label>
+    <input type="text" id="username" name="username"  placeholder="Enter Your Name"><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter Your Email"><br><br>
+    <button id="btn" onclick=getData() type="submit">submit</button>
+
+
+  </form>
+</div>
+  
+
+
+
+
+<script src="promise.js"></script>
+</body>
+</html>
+ 
